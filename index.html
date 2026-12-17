@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IPA ASYIK! — Belajar Sains Jadi Menyenangkan</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html"><span class="brand-icon">✦</span> IPA <b>ASYIK!</b></a>
+  <button class="menu-toggle" aria-label="Buka navigasi" onclick="document.querySelector('.nav').classList.toggle('open')">☰</button>
+  <nav class="nav"><a class="active" href="index.html">Beranda</a><a href="index.html#materi">Materi</a><a href="kuis.html">Kuis</a><a href="guru.html">Guru</a><a href="tentang.html">Tentang</a></nav>
+</header>
+<main>
+  <section class="hero">
+    <div class="hero-copy">
+      <span class="eyebrow">✦ RUANG BELAJAR SAINS ✦</span>
+      <h1>Belajar IPA jadi <span>ASYIK!</span></h1>
+      <p>Jelajahi hal-hal menarik di sekitar kita. Baca materi, tonton video, dan uji pengetahuanmu lewat kuis seru!</p>
+      <a class="btn btn-primary" href="#materi">Mulai Belajar <span>→</span></a>
+    </div>
+    <div class="hero-art" aria-label="Ilustrasi sains"><div class="sun">☀</div><div class="flask">⚗</div><div class="planet">🪐</div><div class="spark s1">✦</div><div class="spark s2">✧</div><div class="art-label">Sains ada di sekitar kita!</div></div>
+  </section>
+  <section class="section" id="materi">
+    <div class="section-heading"><div><span class="eyebrow">AYO EKSPLORASI</span><h2>Pilih materi favoritmu</h2></div><label class="search"><span>⌕</span><input id="searchInput" type="search" placeholder="Cari materi..." oninput="filterCards()"></label></div>
+    <div class="chapter-grid" id="chapterGrid"></div>
+  </section>
+  <section class="quiz-banner"><div><span class="eyebrow">SIAP MENGUJI DIRI?</span><h2>Kuis hari ini menantimu!</h2><p>Jawab pertanyaan, dapatkan skor, dan lihat pembahasan untuk belajar lebih banyak.</p><a class="btn btn-light" href="kuis.html">Mulai Kuis <span>→</span></a></div><div class="quiz-emoji">🧠✨</div></section>
+</main>
+<footer><a class="brand" href="index.html">✦ IPA <b>ASYIK!</b></a><p>Belajar sains, temukan keajaiban di sekitar kita.</p><small>© 2026 IPA ASYIK! · Media belajar interaktif</small></footer>
+<script src="js/data.js"></script><script src="js/main.js"></script>
+</body></html>

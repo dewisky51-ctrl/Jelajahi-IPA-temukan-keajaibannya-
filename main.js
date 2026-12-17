@@ -1,0 +1,3 @@
+function cardMarkup(c){return `<article class="chapter-card" data-title="${c.title.toLowerCase()}"><div class="chapter-icon" style="background:${c.color}">${c.icon}</div><h3>${c.title}</h3><p>${c.desc}</p><a class="card-link" href="materi.html?bab=${c.id}">Pelajari materi →</a></article>`}
+document.getElementById('chapterGrid').innerHTML=CHAPTERS.map(cardMarkup).join('');
+function filterCards(){const q=document.getElementById('searchInput').value.toLowerCase();document.querySelectorAll('.chapter-card').forEach(card=>card.style.display=card.dataset.title.includes(q)?'':'none')}

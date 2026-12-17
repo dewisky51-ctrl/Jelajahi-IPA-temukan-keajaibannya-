@@ -1,0 +1,20 @@
+IPA ASYIK! — PETUNJUK PENGGUNAAN
+
+1. Ekstrak file ZIP ke folder di komputer atau ponsel.
+2. Buka folder IPA-ASYIK.
+3. Buka file index.html menggunakan browser.
+4. Navigasi utama kini berisi Beranda, Materi, Kuis, Guru, dan Tentang.
+5. Pilih salah satu dari empat bab materi.
+6. Pada halaman materi, gunakan daftar bab untuk berpindah materi.
+7. Materi disusun dengan tujuan pembelajaran, subbab, contoh, fakta menarik, dan rangkuman.
+8. Tombol Cari video pembelajaran membuka hasil pencarian YouTube untuk topik tersebut.
+9. Menu Guru berisi panduan penggunaan media dalam pembelajaran. Menu Tentang berisi informasi website dan pengembang.
+10. Buka menu Kuis, pilih bab, lalu tekan Mulai Kuis.
+11. Pilih jawaban dan tekan Periksa Jawaban untuk melihat umpan balik.
+12. Setelah 10 soal, nilai akhir akan ditampilkan.
+
+CATATAN
+- Website dapat berjalan secara lokal tanpa instalasi server.
+- Koneksi internet diperlukan untuk Google Fonts dan membuka pencarian video YouTube.
+- Nilai kuis dihitung di browser dan tidak disimpan ke server.
+- Materi disusun ringkas-terarah sebagai bahan belajar umum. Sesuaikan kedalaman materi dengan kelas dan kurikulum yang digunakan.
